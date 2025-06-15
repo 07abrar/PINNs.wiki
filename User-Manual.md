@@ -76,6 +76,7 @@ model = PINN(
     output_dim=1,
     num_hidden_layers=4,
     device=device,
+    # dtype=torch.double,
     Nd=50,  # number of boundary points
     Nc=1000,  # number of collocation points
     optimizer_type="adam",
